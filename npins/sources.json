@@ -61,9 +61,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "d1570ddc00fc4fc4caf7422803805ee22cca14ff",
-      "url": "https://github.com/zbirenbaum/copilot.lua/archive/d1570ddc00fc4fc4caf7422803805ee22cca14ff.tar.gz",
-      "hash": "sha256-yw3KrsbRPtdoaCZ6SUEjaKR5uo3f8gvDv22lqNmPCSs="
+      "revision": "59403aefb11f2522217ac3926c9f262a2cf789d8",
+      "url": "https://github.com/zbirenbaum/copilot.lua/archive/59403aefb11f2522217ac3926c9f262a2cf789d8.tar.gz",
+      "hash": "sha256-nHoURCjFVs2Y7uWJaXvuXzCOw9hxYuH1E0lR3zwbo+Q="
     },
     "diffview.nvim": {
       "type": "Git",
@@ -139,9 +139,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "24cf4ad5840f0d092e3d8296b17eaf7026bf27f3",
-      "url": "https://github.com/nvim-mini/mini.nvim/archive/24cf4ad5840f0d092e3d8296b17eaf7026bf27f3.tar.gz",
-      "hash": "sha256-WX+h7Jd7U0pja16S4YjveQLUPcYw6Fr4LJ3+BjbAJ4w="
+      "revision": "39334e0f4dec24ef159945067e222318392a65c5",
+      "url": "https://github.com/nvim-mini/mini.nvim/archive/39334e0f4dec24ef159945067e222318392a65c5.tar.gz",
+      "hash": "sha256-LxtJzGNB7jN03GyUjs/7PVx1umjqB/CD+gSbFs5npZo="
     },
     "neocord": {
       "type": "Git",
@@ -165,9 +165,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "df7be04d6de5781cc5546168aedbae854987f495",
-      "url": "https://github.com/nvimtools/none-ls.nvim/archive/df7be04d6de5781cc5546168aedbae854987f495.tar.gz",
-      "hash": "sha256-TXbG7lLIuDVmQPoZX4C6qArTv+2hFfX17fSL9zWMhuU="
+      "revision": "838f6f9df491bf0d3e5afc91866a052ed5d6e680",
+      "url": "https://github.com/nvimtools/none-ls.nvim/archive/838f6f9df491bf0d3e5afc91866a052ed5d6e680.tar.gz",
+      "hash": "sha256-ewbCo9JFEBt9ksPcPi5mKgZ79l03ZOxEAg+lPLaGGus="
     },
     "nvim-autopairs": {
       "type": "Git",
@@ -269,9 +269,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
-      "url": "https://github.com/folke/tokyonight.nvim/archive/cdc07ac78467a233fd62c493de29a17e0cf2b2b6.tar.gz",
-      "hash": "sha256-a9iRWue7DB7s/wNdxqqB51Jya5P9X6sDftqhdmKggU0="
+      "revision": "d8e9ca64c0b8e574051f14bf1486ecd12b81de89",
+      "url": "https://github.com/folke/tokyonight.nvim/archive/d8e9ca64c0b8e574051f14bf1486ecd12b81de89.tar.gz",
+      "hash": "sha256-St4visVKXjDxXBapCa8c+TomBbQps4EtkO3mDTyBUK0="
     },
     "trouble.nvim": {
       "type": "Git",
