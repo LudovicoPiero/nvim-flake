@@ -9,9 +9,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "0abc8f390b278c3b4aabc4c004ac8a088b65cf24",
-      "url": "https://github.com/L3MON4D3/LuaSnip/archive/0abc8f390b278c3b4aabc4c004ac8a088b65cf24.tar.gz",
-      "hash": "sha256-5Dm5maKjGcduew/cUZTWeyyVEgpZ0OpoVdMRYEw8Li0="
+      "revision": "8f449f085441b134cc7c14f7b4cb55b881f6871a",
+      "url": "https://github.com/L3MON4D3/LuaSnip/archive/8f449f085441b134cc7c14f7b4cb55b881f6871a.tar.gz",
+      "hash": "sha256-j4Y8VweQeHlj4XvnR5gcbYkJDD6kE4CvPQbb82gFegM="
     },
     "blink-cmp-copilot": {
       "type": "Git",
@@ -48,9 +48,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
-      "url": "https://github.com/stevearc/conform.nvim/archive/3b3a6a296e1bb25ae31d7f41db53be7913a3ed82.tar.gz",
-      "hash": "sha256-7Tqr/dUVjNHrQJmQMxil1orZqtpkI0bvvtgXZPVKTUU="
+      "revision": "a4938f667f36de219b97becb363c6d2296150ef2",
+      "url": "https://github.com/stevearc/conform.nvim/archive/a4938f667f36de219b97becb363c6d2296150ef2.tar.gz",
+      "hash": "sha256-4DEh636DNtCnICt6j8OxUuvVFr+63lACRPm11zIfXn8="
     },
     "copilot.lua": {
       "type": "Git",
@@ -113,9 +113,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "3a807e2df9b8cf65997d49d41842d6229b484eed",
-      "url": "https://github.com/lewis6991/gitsigns.nvim/archive/3a807e2df9b8cf65997d49d41842d6229b484eed.tar.gz",
-      "hash": "sha256-rhip0EIhNV4dsq24hEkEV7K45Qorcx6fGjtv1J3SnUg="
+      "revision": "c932f605baf74156ecfd2f6de4e498cdb815e310",
+      "url": "https://github.com/lewis6991/gitsigns.nvim/archive/c932f605baf74156ecfd2f6de4e498cdb815e310.tar.gz",
+      "hash": "sha256-yTU+O/4vWkXpOLIRSQV95KR3YmsAfkgdidHqf1tcveA="
     },
     "guess-indent.nvim": {
       "type": "Git",
@@ -139,9 +139,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "98b42cdb64ca6ab36ec4f5a623f983a9fd579a96",
-      "url": "https://github.com/nvim-mini/mini.nvim/archive/98b42cdb64ca6ab36ec4f5a623f983a9fd579a96.tar.gz",
-      "hash": "sha256-Kl96cp3rZDsrra2xPQ4Q64ZymS6Pa/I26o6GOPd6CEU="
+      "revision": "040748f045a874174257a79a5cb3ac3e4d74e3bf",
+      "url": "https://github.com/nvim-mini/mini.nvim/archive/040748f045a874174257a79a5cb3ac3e4d74e3bf.tar.gz",
+      "hash": "sha256-aYupORqCypmpXxOZd/tiL0qZ6zN4S7sAB18QciTwlm0="
     },
     "neocord": {
       "type": "Git",
@@ -217,9 +217,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
-      "url": "https://github.com/nvim-tree/nvim-web-devicons/archive/55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e.tar.gz",
-      "hash": "sha256-Pc6jvaRPp5D3f9ZoY4u/O917wyShmzVsL+dyUmGGs9A="
+      "revision": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
+      "url": "https://github.com/nvim-tree/nvim-web-devicons/archive/ff24e6b2dca4468aceb55418aa6938273dadb8eb.tar.gz",
+      "hash": "sha256-CqxISTy1gsc90HgHpPxqBJBCwPTNnDjd6B9OZ9p2JLk="
     },
     "oil.nvim": {
       "type": "Git",
@@ -230,9 +230,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
-      "url": "https://github.com/stevearc/oil.nvim/archive/b01b38ee78db96404c139f6c8f50a44be55fe66e.tar.gz",
-      "hash": "sha256-iKjzaHRbSZ2bJPHqGjCtZ8K7xAAa/MNJAwTdjunm4Ck="
+      "revision": "a4f13bead0adbae0744ed8b9920144c9852e8a0f",
+      "url": "https://github.com/stevearc/oil.nvim/archive/a4f13bead0adbae0744ed8b9920144c9852e8a0f.tar.gz",
+      "hash": "sha256-n79GT75jLLSuobucmVujJoRGbmU4VDtIkafZdnYIPAw="
     },
     "snacks.nvim": {
       "type": "Git",
@@ -243,9 +243,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "882c996cf28183f4d63640de0b4c02ec886d01f2",
-      "url": "https://github.com/folke/snacks.nvim/archive/882c996cf28183f4d63640de0b4c02ec886d01f2.tar.gz",
-      "hash": "sha256-gU0XjCcnmZNwZ/erukA8miBiMKaSsSiInLtiv+OyEJI="
+      "revision": "e620d0144be6c3fba16026e94a98d4a56d56f1d1",
+      "url": "https://github.com/folke/snacks.nvim/archive/e620d0144be6c3fba16026e94a98d4a56d56f1d1.tar.gz",
+      "hash": "sha256-N51wrhRFnQRDo7f99I8kY/8E6yOdNIq1Q0HRPjnc2gU="
     },
     "todo-comments.nvim": {
       "type": "Git",
@@ -282,9 +282,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "bd67efe408d4816e25e8491cc5ad4088e708a69a",
-      "url": "https://github.com/folke/trouble.nvim/archive/bd67efe408d4816e25e8491cc5ad4088e708a69a.tar.gz",
-      "hash": "sha256-6U/KWjvRMxWIxcsI2xNU/ltfgkaFG4E3BdzC7brK/DI="
+      "revision": "2013559c707ee997a205b29fb21cdde058bb9ad7",
+      "url": "https://github.com/folke/trouble.nvim/archive/2013559c707ee997a205b29fb21cdde058bb9ad7.tar.gz",
+      "hash": "sha256-iALK7rGZQwbPb+pAw5wqUofhVqPkoo49y6S4pwpMSpg="
     },
     "which-key.nvim": {
       "type": "Git",
