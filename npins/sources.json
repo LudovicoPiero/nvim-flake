@@ -139,9 +139,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "e94284c2a9f0aeda0b3f84c2f60b34b871e07ac7",
-      "url": "https://github.com/nvim-mini/mini.nvim/archive/e94284c2a9f0aeda0b3f84c2f60b34b871e07ac7.tar.gz",
-      "hash": "sha256-3RbpRiHCWggRyUjLs1Up7cGtQa3zoVMYBfMZejBcRCg="
+      "revision": "0ba9b9911720938f22d7c0bbdd6fd116888f6ddd",
+      "url": "https://github.com/nvim-mini/mini.nvim/archive/0ba9b9911720938f22d7c0bbdd6fd116888f6ddd.tar.gz",
+      "hash": "sha256-V58CeVrcHvz8KE/T7RclIz/gcqk2R+3ZNLKCvbcAuWs="
     },
     "neocord": {
       "type": "Git",
