@@ -139,9 +139,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "017e1379c5a2670f4556de5354c2b8598976cb5e",
-      "url": "https://github.com/nvim-mini/mini.nvim/archive/017e1379c5a2670f4556de5354c2b8598976cb5e.tar.gz",
-      "hash": "sha256-2/1tUmYmMz2J0dxLU9Hw7RQ/63AMxOvd4wv8armKWU0="
+      "revision": "d5b9f1220858198d38b4d34c985aef086ac3e3c8",
+      "url": "https://github.com/nvim-mini/mini.nvim/archive/d5b9f1220858198d38b4d34c985aef086ac3e3c8.tar.gz",
+      "hash": "sha256-Kx6Vjexr2JRe6cWM+9kHi0D5tlUA+4hOPOLJV5xN07o="
     },
     "neocord": {
       "type": "Git",
@@ -204,9 +204,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "d74c816c4917a3b752adb68b24f82c3900088705",
-      "url": "https://github.com/neovim/nvim-lspconfig/archive/d74c816c4917a3b752adb68b24f82c3900088705.tar.gz",
-      "hash": "sha256-zhDg0ILteToOllzS9sJ5oE2ItBcdRoB+VhmTD8Og+BQ="
+      "revision": "37967137030908f63fe654affe22d71cd2abf7d1",
+      "url": "https://github.com/neovim/nvim-lspconfig/archive/37967137030908f63fe654affe22d71cd2abf7d1.tar.gz",
+      "hash": "sha256-zEZuFDfq48RbThhJ73jfQ8SGxBExXkca306+MLgSyQg="
     },
     "nvim-web-devicons": {
       "type": "Git",
@@ -217,9 +217,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
-      "url": "https://github.com/nvim-tree/nvim-web-devicons/archive/a4ae0b8c865d28e45eb364168ec0548cc54ab82b.tar.gz",
-      "hash": "sha256-bitxLyxFFiofhoe5RBvoXilGjI1vIZrP7UhEtSny1HY="
+      "revision": "1058ecdb7f3b6395dd464b02581ee0e4b1ff44d9",
+      "url": "https://github.com/nvim-tree/nvim-web-devicons/archive/1058ecdb7f3b6395dd464b02581ee0e4b1ff44d9.tar.gz",
+      "hash": "sha256-By7NEmmhoHQwFdvKqqC2oSc90PKl4Bk8lRh69+3TP8U="
     },
     "oil.nvim": {
       "type": "Git",
